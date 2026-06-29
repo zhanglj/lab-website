@@ -1,0 +1,13 @@
+# Ignore temporary files and editor folders
+.DS_Store
+Thumbs.db
+*.log
+
+# PowerShell job scripts
+serve.ps1
+serve_8001.ps1
+serve_5500.ps1
+serve_55000.ps1
+
+# Node artifacts (optional)
+node_modules/
